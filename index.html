@@ -91,10 +91,12 @@
         </div>
         <p class="role">Software Developer</p>
         <ul>
-          <li>Built a bidirectional Rails–Asana integration (API + webhooks) that moved operational teams from waterfall-style tracking to agile workflows, automating downstream actions like policy renewals and report generation</li>
-          <li>Designed a concurrency-control mechanism serializing webhook processing around Rails transactions to prevent race conditions</li>
-          <li>Shipped a Rails commission platform with configurable multi-party payout splits, reconciliation logic, and cron-scheduled statement generation, replacing a manual process</li>
-          <li>Acted as engineering escalation point for 100+ production incidents; strengthened SOC 2 and security compliance by closing access-control gaps</li>
+          <li>Built the Rails backend for a mobile benefits self-enrolment app, with API endpoints for enrolment, coverage and beneficiary designations, bilingual signed-PDF generation, and idempotent insurer-certificate sync</li>
+          <li>Built a bidirectional Rails–Asana integration (API + webhooks) that moved operational teams from waterfall tracking to agile workflows, automating policy renewals and reports</li>
+          <li>Designed a concurrency-control mechanism serializing webhook processing around Rails transactions, queuing updates until record locks were released to prevent race conditions</li>
+          <li>Shipped a Rails commission platform with configurable multi-party payout splits, per-category rate rules, reconciliation for withheld third-party payments, and scheduled statements, replacing a manual process</li>
+          <li>Served as engineering escalation point for 100+ production incidents, including recovering customer data wiped by a failed migration; strengthened SOC 2 compliance by closing admin access-control gaps, restricting sensitive reports by role, and removing data-leakage vectors</li>
+          <li>Reviewed 400+ pull requests across nine engineers, catching defects before release and keeping conventions consistent</li>
         </ul>
       </div>
 
